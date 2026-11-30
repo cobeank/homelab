@@ -15,6 +15,6 @@ external-dns:
   #       key: godaddy-api-secret
   extraArgs:
   # - --godaddy-api-key="$(EXTERNAL_DNS_GODADDY_API_KEY)"
-  - --godaddy-api-key='2ymySsEhyS_H8AqK4cJzCCqho8RtS2T6o'
+  - --godaddy-api-key=2ymySsEhyS_H8AqK4cJzCCqho8RtS2T6o
   # - --godaddy-api-secret="$(EXTERNAL_DNS_GODADDY_API_SECRET)"
-  - --godaddy-api-secret='EQ3ZrTpexbAXScsFXiKNoY'
+  - --godaddy-api-secret=EQ3ZrTpexbAXScsFXiKNoY
