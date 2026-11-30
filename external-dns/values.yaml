@@ -17,5 +17,3 @@ external-dns:
   - --godaddy-api-key=$(EXTERNAL_DNS_GODADDY_API_KEY)
   - --godaddy-api-secret=$(EXTERNAL_DNS_GODADDY_API_SECRET)
   - --domain-filter=cobean.net
-  # - --godaddy-api-key=2ymySsEhyS_H8AqK4cJzCCqho8RtS2T6o
-  # - --godaddy-api-secret=EQ3ZrTpexbAXScsFXiKNoY
