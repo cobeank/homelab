@@ -1,0 +1,14 @@
+apiVersion: cert-manager.io/v1
+kind: Issuer
+metadata:
+  name: example-issuer
+spec:
+  acme:
+   server: https://acme-staging-v02.api.letsencrypt.org/directory
+   privateKeySecretRef:
+     name: example-issuer-account-key
+   solvers:
+    - dns01:
+        webhook:
+          groupName: cert-manager-webhook.lion7.dev
+          solverName: external-dns
