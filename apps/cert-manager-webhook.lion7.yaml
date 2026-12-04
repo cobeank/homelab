@@ -6,12 +6,12 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/cobeank/homelab.git
-    targetRevision: HEAD
-    path: external-dns
+    chart: external-dns-webhook
+    repoURL: ghcr.io/lion7/cert-manager-webhook-external-dns
+    targetRevision: 0.0.4
   destination:
     server: https://kubernetes.default.svc
-    namespace: external-dns
+    namespace: cert-manager-webhook
   syncPolicy:
     syncOptions:
       - CreateNamespace=true
