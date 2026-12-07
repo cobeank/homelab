@@ -1,19 +1,19 @@
 external-dns:
-  policy: sync
+  policy: upsert-only
   provider:
     name: godaddy
   env:
-  - name: EXTERNAL_DNS_GODADDY_API_KEY
-    valueFrom:
-      secretKeyRef:
-        name: godaddy-api-key
-        key: godaddy-api-key
-  - name: EXTERNAL_DNS_GODADDY_API_SECRET
-    valueFrom:
-      secretKeyRef:
-        name: godaddy-api-secret
-        key: godaddy-api-secret
+    - name: EXTERNAL_DNS_GODADDY_API_KEY
+      valueFrom:
+        secretKeyRef:
+          name: godaddy-api-key
+          key: godaddy-api-key
+    - name: EXTERNAL_DNS_GODADDY_API_SECRET
+      valueFrom:
+        secretKeyRef:
+          name: godaddy-api-secret
+          key: godaddy-api-secret
   extraArgs:
-  - --godaddy-api-key=$(EXTERNAL_DNS_GODADDY_API_KEY)
-  - --godaddy-api-secret=$(EXTERNAL_DNS_GODADDY_API_SECRET)
-  - --domain-filter=cobean.net
+    - --godaddy-api-key=$(EXTERNAL_DNS_GODADDY_API_KEY)
+    - --godaddy-api-secret=$(EXTERNAL_DNS_GODADDY_API_SECRET)
+    - --domain-filter=cobean.net
